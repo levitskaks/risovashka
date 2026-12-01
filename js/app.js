@@ -123,15 +123,18 @@ screens.home = (greeted = false) => {
 
   const map = $('#map', el);
   let lastLevel = 0;
+  let row = null; // grid of circles for the current level
   LESSONS.forEach((l, i) => {
     if (l.level !== lastLevel) {
       lastLevel = l.level;
       map.append(h(`<div class="level-h">${LEVELS[l.level]}</div>`));
+      row = h('<div class="level-row"></div>');
+      map.append(row);
     }
     const open = unlocked(i);
     const stars = state.stars[l.id] || 0;
     const node = h(`
-      <div class="stop pos${i % 4}">
+      <div class="stop">
         <button class="node ${open ? '' : 'locked'} ${i === nextIdx ? 'current' : ''}" style="--c:${l.color}" aria-label="${l.title}">
           <span class="em">${open ? l.emoji : '🔒'}</span>
         </button>
@@ -143,7 +146,7 @@ screens.home = (greeted = false) => {
       sfx.pop();
       go('lesson', l.id);
     };
-    map.append(node);
+    row.append(node);
   });
 
   el.querySelectorAll('[data-go]').forEach((b) => { b.onclick = () => { sfx.tap(); go(b.dataset.go); }; });

@@ -311,3 +311,21 @@ legend { padding: 0 8px; }
 .paper-card .count { margin-top: 8px; color: var(--orange); font-size: 26px; }
 .paper .g-ref { stroke-width: 3.5; }
 .paper .g-anim { stroke-width: 6; }
+
+/* ---------- map as a grid of circles per level (no long snake) ---------- */
+.map { max-width: 1100px; background: none; padding: 8px 0 60px; }
+.level-row {
+  display: grid; grid-template-columns: repeat(auto-fill, minmax(118px, 1fr));
+  gap: 14px 10px; justify-items: center;
+}
+.level-row .stop { margin: 0; transform: none; }
+.level-row .node { width: 96px; height: 96px; border-width: 5px; }
+.level-row .node .em { font-size: 46px; }
+.level-row .label { font-size: 17px; text-align: center; line-height: 1.15; margin-top: 6px; background: none; }
+.level-row .stars { font-size: 18px; }
+.level-row .node.current { outline-width: 4px; outline-offset: 5px; }
+@media (max-width: 520px) {
+  .level-row { grid-template-columns: repeat(3, 1fr); }
+  .level-row .node { width: 80px; height: 80px; }
+  .level-row .node .em { font-size: 38px; }
+}

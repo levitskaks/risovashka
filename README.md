@@ -3,7 +3,9 @@
 A free, offline-capable drawing-lessons web app for a child (inspired by the
 idea behind Simply Draw, with no subscription, ads, accounts or tracking).
 
-## Run
+**Play:** https://levitskaks.github.io/risovashka/ — on an iPad open it in Safari, then Share → «На экран Домой». It works offline after the first visit.
+
+## Run locally
 
 ```sh
 ./serve.sh          # http://localhost:5188
