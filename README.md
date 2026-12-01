@@ -33,7 +33,7 @@ Text without a recording falls back to browser speech.
 
 | Area | Details |
 |---|---|
-| Lesson map | 71 lessons (the last three — «Натюрморт», «Пейзаж», «Портрет» — are adult-style: hatching, perspective, proportions; steps with `light: true` are faint construction lines) in 5 levels (🌱 Совсем просто → 👑 Для мастеров), all open so the child can choose (the order only suggests easy → hard), 1–3 stars each. A big switch above the map: 📱 На экране / 📄 На бумаге |
+| Lesson map | 71 lessons (the last three teach artist techniques: «Натюрморт» — hatching, light and shadow; «Пейзаж» — horizon and perspective; «Портрет» — a cute cartoon girl built on helper lines, with eye highlights; steps with `light: true` are faint construction lines drawn with a thin grey pencil) in 5 levels (🌱 Совсем просто → 👑 Для мастеров), all open so the child can choose (the order only suggests easy → hard), 1–3 stars each. A big switch above the map: 📱 На экране / 📄 На бумаге |
 | Lesson | The pencil mascot draws each step (animated), says it aloud; the child traces a dashed line or repeats it ("watch" mode). A kind score (coverage + precision) gives 1–3 stars, never a fail |
 | Colouring | After the outline: fill bucket (bounded by the child's lines and the invisible lesson outline), marker, rainbow, glitter, stickers, eraser |
 | Rewards | Confetti, stars, a sticker per lesson, golden sticker for 3 stars |
