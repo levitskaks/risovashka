@@ -1,0 +1,9 @@
+{
+  "name": "risovashka",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "start": "./serve.sh",
+    "voice": "node tools/voice.mjs"
+  }
+}
