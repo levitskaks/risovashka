@@ -1,5 +1,5 @@
 // Offline support: network first (so updates show up), cache as fallback.
-const CACHE = 'risovashka-v7';
+const CACHE = 'risovashka-v8';
 const SHELL = [
   './', 'index.html', 'manifest.webmanifest', 'css/style.css',
   'js/app.js', 'js/board.js', 'js/guide.js', 'js/lessons.js', 'js/lessons-more.js', 'js/lessons-extra.js', 'js/shapes.js', 'js/store.js', 'js/audio.js', 'js/fx.js', 'js/phrases.js', 'js/text.js', 'audio/manifest.json',
