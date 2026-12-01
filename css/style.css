@@ -329,3 +329,4 @@ legend { padding: 0 8px; }
   .level-row .node { width: 80px; height: 80px; }
   .level-row .node .em { font-size: 38px; }
 }
+.g-light { stroke: #9AA0A6; stroke-width: 2; opacity: .55; }

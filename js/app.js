@@ -281,13 +281,28 @@ screens.lesson = (id) => {
     $('#undo', el).hidden = true;
   }
 
+  // Construction-line steps switch the pencil to thin light grey, like drawing "lightly".
+  let normalPencil = null;
+  function lightPencil(on) {
+    if (on && !normalPencil) {
+      normalPencil = { color: board.color, size: board.size };
+      board.color = '#B8BDC7';
+      board.size = 0;
+    } else if (!on && normalPencil) {
+      Object.assign(board, normalPencil);
+      normalPencil = null;
+    }
+    $('.toolbox', el)?.sync();
+  }
+
   async function showStep(queue = false) {
     renderDots();
     const s = L.steps[step];
     if (paper) $('#count', el).textContent = `Шаг ${step + 1} из ${L.steps.length}`;
     guide.clear();
     L.steps.slice(0, step).forEach((p) => p.paths.forEach((d) =>
-      guide.add(d, paper ? 'g-ref' : help === 'trace' ? 'g-prev' : 'g-none')));
+      guide.add(d, p.light ? 'g-light' : paper ? 'g-ref' : help === 'trace' ? 'g-prev' : 'g-none')));
+    if (!paper) lightPencil(!!s.light);
     say(s.say, queue);
     board.enabled = false;
     nextBtn.disabled = true;

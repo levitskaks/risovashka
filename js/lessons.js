@@ -157,5 +157,6 @@ const BASE = [
 // Stable sort keeps the hand-picked order inside each level.
 export const LESSONS = [...BASE, ...MORE, ...EXTRA].sort((a, b) => a.level - b.level);
 
-// All outline paths of a lesson, used for colouring pages and fill borders.
-export const allPaths = (lesson) => lesson.steps.flatMap((s) => s.paths);
+// Outline paths of a lesson, used for colouring pages and fill borders.
+// Steps marked `light` are construction lines (drawn faintly) and are left out.
+export const allPaths = (lesson) => lesson.steps.filter((s) => !s.light).flatMap((s) => s.paths);
